@@ -1,0 +1,6 @@
+{
+  "name": "Planificateur de Projets IA",
+  "description": "Gestion et planification intelligente de projets assistée par intelligence artificielle",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
